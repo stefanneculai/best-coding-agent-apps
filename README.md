@@ -1,102 +1,145 @@
 <div align="center">
 
-<img src="assets/header.png" width="100%" alt="Awesome Coding Agent Apps — three parallel branches, one ready, one running, one waiting">
+<img src="assets/header.png" width="100%" alt="Three parallel tasks, one ready, one running and one waiting">
 
-**22 tools for running coding agents in parallel.**
-
-[Workspaces](#workspaces) · [Terminals](#terminals) · [Task orchestration](#task-orchestration) · [Agent apps and editors](#agent-apps-and-editors) · [Worktree tools](#worktree-tools)
+<h1>Run coding agents in parallel</h1>
 
 </div>
 
-## Where to start
-
-One agent is fixing a bug. Another is writing tests. A third has been waiting twenty minutes for you to answer a question.
-
-| I want to… | Try these first |
+| I want to… | Explore |
 | --- | --- |
-| Run Claude Code and Codex side by side | [Dockazor](https://www.dockazor.com/), [Orca](https://orca.dev/), [T3 Code](https://t3.codes/) |
-| Check on agents from my phone | [Herdr](https://herdr.dev/), [Agent of Empires](https://github.com/agent-of-empires/agent-of-empires) |
-| Automate new worktree setup | [workmux](https://github.com/raine/workmux), [Worktrunk](https://worktrunk.dev/) |
-| Compare several solutions to the same task | [Cursor](https://cursor.com/changelog/3-0), [Paradev](https://docs.paradev.com/workspaces) |
-| See which pull requests need my attention | [Emdash Classic](https://github.com/generalaction/emdash), [Orchestrator.inc](https://github.com/OrchestratorInc/agent-orchestrator) |
+| Run Claude Code and Codex side by side | [Workspaces](#workspaces) · [Screenshots](#workspace-screenshots) |
+| See which terminal session needs an answer | [Terminals](#terminals) |
+| Assign tasks and track them through review | [Task orchestration](#task-orchestration) |
+| Run parallel sessions in my editor or agent app | [Agent apps and editors](#agent-apps-and-editors) |
+| Automate setup for each branch | [Worktree tools](#worktree-tools) |
+| Try two approaches without installing another app | [Git walkthrough](#try-it-with-git-alone) |
 
-**New to worktrees?** [Try two parallel sessions with Git alone](#try-it-with-git-alone).
+**I build Dockazor.** Each category lists tools alphabetically. [Selection criteria](#how-tools-are-selected)
 
 ## Workspaces
 
-Bring agents like Claude Code, Codex, and OpenCode into one app.
-
-| Project | A reason to try it |
-| --- | --- |
-| <img src="assets/icons/dockazor.svg" width="22" height="22" align="absmiddle" alt=""> [**Dockazor**](https://www.dockazor.com/) | Start a task in a Git worktree on your Mac, run your installed coding agents, review the diff, and merge from the same window. |
-| <img src="assets/icons/emdash.svg" width="22" height="22" align="absmiddle" alt=""> [**Emdash Classic**](https://github.com/generalaction/emdash) | Run agents locally or over SSH, then inspect CI checks and merge pull requests from the desktop app. |
-| <img src="assets/icons/herdr.svg" width="22" height="22" align="absmiddle" alt=""> [**Herdr**](https://herdr.dev/) | See agents from several machines in one sidebar and answer a waiting terminal prompt from your phone. |
-| <img src="assets/icons/orca.svg" width="22" height="22" align="absmiddle" alt=""> [**Orca**](https://orca.dev/) | Give each agent a worktree and switch between chat, a terminal, and code review. Send tasks from Slack, Linear, or GitHub. |
-| <img src="assets/icons/paradev.svg" width="22" height="22" align="absmiddle" alt=""> [**Paradev**](https://docs.paradev.com/workspaces) | Try competing approaches in parallel using local worktrees or separate cloud clones. Formerly Superset. |
-| <img src="assets/icons/t3-code.svg" width="22" height="22" align="absmiddle" alt=""> [**T3 Code**](https://t3.codes/) | Use your existing agent subscriptions in one desktop or web app. Mix providers in a single thread. |
+<table>
+  <tr><th align="left" width="24%">Project</th><th align="left" width="900">When to use it</th></tr>
+  <tr><td><img src="assets/icons/dockazor.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://www.dockazor.com/"><strong>Dockazor</strong></a></td><td>Review and merge changes from separate worktrees in one window.</td></tr>
+  <tr><td><img src="assets/icons/emdash.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/generalaction/emdash"><strong>Emdash&nbsp;Classic</strong></a></td><td>Run agents over SSH, check CI results and merge pull requests.</td></tr>
+  <tr><td><img src="assets/icons/herdr.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://herdr.dev/"><strong>Herdr</strong></a></td><td>Answer agents on multiple machines from your phone.</td></tr>
+  <tr><td><img src="assets/icons/orca.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://orca.dev/"><strong>Orca</strong></a></td><td>Start jobs from Slack, Linear or GitHub and follow them in chat.</td></tr>
+  <tr><td><img src="assets/icons/paradev.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://docs.paradev.com/workspaces"><strong>Paradev</strong></a></td><td>Compare solutions in local worktrees or separate cloud clones.</td></tr>
+  <tr><td><img src="assets/icons/t3-code.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://t3.codes/"><strong>T3&nbsp;Code</strong></a></td><td>Use different agents for planning and coding in the same thread.</td></tr>
+</table>
 
 ## Terminals
 
-Keep your shell workflow and see which session needs you next.
-
-| Project | A reason to try it |
-| --- | --- |
-| <img src="assets/icons/agent-deck.svg" width="22" height="22" align="absmiddle" alt=""> [**Agent Deck**](https://github.com/asheshgoplani/agent-deck) | Preview live tmux sessions, spot agents waiting for input, and fork a conversation to explore another approach. |
-| <img src="assets/icons/agent-of-empires.svg" width="22" height="22" align="absmiddle" alt=""> [**Agent of Empires**](https://github.com/agent-of-empires/agent-of-empires) | Keep sessions running in tmux, reach them through a web dashboard, and optionally run agents in Docker. |
-| <img src="assets/icons/amux.svg" width="22" height="22" align="absmiddle" alt=""> [**amux**](https://github.com/andyrewlee/amux) | Import worktrees you already created and manage agent terminals inside each workspace. |
-| <img src="assets/icons/ccmanager.svg" width="22" height="22" align="absmiddle" alt=""> [**CCManager**](https://github.com/kbwo/ccmanager) | See which sessions are busy, waiting, or idle. Create, merge, and remove worktrees from the same interface. |
-| <img src="assets/icons/claude-squad.svg" width="22" height="22" align="absmiddle" alt=""> [**Claude Squad**](https://github.com/smtg-ai/claude-squad) | Pair each tmux session with a branch and worktree. Pause a session, inspect the changes, and resume it later. |
-| <img src="assets/icons/cmux.svg" width="22" height="22" align="absmiddle" alt=""> [**cmux**](https://cmux.com/) | Put terminals and browser panes side by side. Notification rings point to the workspace that needs a reply. |
+<table>
+  <tr><th align="left" width="24%">Project</th><th align="left" width="900">When to use it</th></tr>
+  <tr><td><img src="assets/icons/agent-deck.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/asheshgoplani/agent-deck"><strong>Agent&nbsp;Deck</strong></a></td><td>Preview tmux sessions and fork a chat to try another approach.</td></tr>
+  <tr><td><img src="assets/icons/agent-of-empires.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/agent-of-empires/agent-of-empires"><strong>Agent&nbsp;of&nbsp;Empires</strong></a></td><td>Manage tmux sessions in a browser and run agents in Docker.</td></tr>
+  <tr><td>&emsp;&nbsp;&nbsp;<a href="https://github.com/andyrewlee/amux"><strong>amux</strong></a></td><td>Import existing worktrees and manage their terminals together.</td></tr>
+  <tr><td>&emsp;&nbsp;&nbsp;<a href="https://github.com/kbwo/ccmanager"><strong>CCManager</strong></a></td><td>Track sessions across worktrees without setting up tmux.</td></tr>
+  <tr><td><img src="assets/icons/claude-squad.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/smtg-ai/claude-squad"><strong>Claude&nbsp;Squad</strong></a></td><td>Give each session a branch and review its changes before pushing.</td></tr>
+  <tr><td><img src="assets/icons/cmux.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://cmux.com/"><strong>cmux</strong></a></td><td>Open a browser beside your shell and spot panes waiting for input.</td></tr>
+</table>
 
 ## Task orchestration
 
-Delegate work across agents and track each task through review.
-
-| Project | A reason to try it |
-| --- | --- |
-| <img src="assets/icons/conductor.svg" width="22" height="22" align="absmiddle" alt=""> [**Conductor**](https://www.conductor.build/) | Give each cloud agent its own virtual machine with the repository and dependencies ready to go. |
-| <img src="assets/icons/orchestrator.svg" width="22" height="22" align="absmiddle" alt=""> [**Orchestrator.inc**](https://github.com/OrchestratorInc/agent-orchestrator) | Ask a lead agent to split a project into tasks. The board groups sessions by progress, CI results, and review feedback. |
-| <img src="assets/icons/vibe-kanban.svg" width="22" height="22" align="absmiddle" alt=""> [**Vibe Kanban**](https://www.vibekanban.com/) | Start worktree sessions from a task board and review the diffs. The team has announced a move to community maintenance. |
+<table>
+  <tr><th align="left" width="24%">Project</th><th align="left" width="900">When to use it</th></tr>
+  <tr><td><img src="assets/icons/conductor.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://www.conductor.build/"><strong>Conductor</strong></a></td><td>Give each task a cloud VM and share it with teammates.</td></tr>
+  <tr><td><img src="assets/icons/orchestrator.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/OrchestratorInc/agent-orchestrator"><strong>Orchestrator.inc</strong></a></td><td>Group sessions by progress, CI results and review status.</td></tr>
+  <tr><td><img src="assets/icons/vibe-kanban.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://www.vibekanban.com/"><strong>Vibe&nbsp;Kanban</strong></a></td><td>Start an agent in a new worktree directly from a task card.</td></tr>
+</table>
 
 ## Agent apps and editors
 
-Try the parallel workflow in an app you already use.
-
-| Project | A reason to try it |
-| --- | --- |
-| <img src="assets/icons/claude-desktop.svg" width="22" height="22" align="absmiddle" alt=""> [**Claude Desktop**](https://code.claude.com/docs/en/desktop) | Open the Code tab to run Claude Code sessions in separate worktrees. Preview the app and comment on changes. |
-| <img src="assets/icons/codex.svg" width="22" height="22" align="absmiddle" alt=""> [**Codex app**](https://openai.com/index/introducing-the-codex-app/) | Run multiple threads against the same repository in separate worktrees and inspect an agent’s changes locally. |
-| <img src="assets/icons/cursor.svg" width="22" height="22" align="absmiddle" alt=""> [**Cursor**](https://cursor.com/changelog/3-0) | Use `/best-of-n` to send one task to several models in separate worktrees and compare the results. |
-| <img src="assets/icons/jetbrains-air.svg" width="22" height="22" align="absmiddle" alt=""> [**JetBrains Air**](https://www.jetbrains.com/air/) | Track sessions across projects and leave line comments on a diff for the agent to address. |
-| <img src="assets/icons/vs-code.svg" width="22" height="22" align="absmiddle" alt=""> [**VS Code**](https://code.visualstudio.com/docs/agents/run/agents-window) | Choose **New Worktree** in the Agents window to start from another branch while keeping your current checkout open. |
+<table>
+  <tr><th align="left" width="24%">Project</th><th align="left" width="900">When to use it</th></tr>
+  <tr><td><img src="assets/icons/claude-desktop.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://code.claude.com/docs/en/desktop"><strong>Claude&nbsp;Desktop</strong></a></td><td>Preview changes and comment on diffs in the Code tab.</td></tr>
+  <tr><td><img src="assets/icons/codex.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://openai.com/codex/"><strong>Codex&nbsp;app</strong></a></td><td>Run parallel threads on one repo and review each worktree locally.</td></tr>
+  <tr><td><img src="assets/icons/grok-build.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://grok.com/product/build"><strong>Grok&nbsp;Build</strong></a></td><td>Run agents in the cloud and review their changes in the editor.</td></tr>
+  <tr><td><img src="assets/icons/jetbrains-air.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://www.jetbrains.com/air/"><strong>JetBrains&nbsp;Air</strong></a></td><td>Start tasks in your IDE and track them on your phone.</td></tr>
+  <tr><td><img src="assets/icons/vs-code.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://code.visualstudio.com/docs/agents/run/agents-window"><strong>VS&nbsp;Code</strong></a></td><td>Give an agent its own worktree while you keep editing your branch.</td></tr>
+</table>
 
 ## Worktree tools
 
-Prepare a clean checkout for each task and automate the setup you repeat.
+<table>
+  <tr><th align="left" width="24%">Project</th><th align="left" width="900">When to use it</th></tr>
+  <tr><td><img src="assets/icons/workmux.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/raine/workmux"><strong>workmux</strong></a></td><td>Open a terminal per worktree and copy in selected local files.</td></tr>
+  <tr><td><img src="assets/icons/worktrunk.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://worktrunk.dev/"><strong>Worktrunk</strong></a></td><td>Run setup hooks and switch between worktrees from your shell.</td></tr>
+</table>
 
-| Project | A reason to try it |
-| --- | --- |
-| <img src="assets/icons/workmux.svg" width="22" height="22" align="absmiddle" alt=""> [**workmux**](https://github.com/raine/workmux) | Create a worktree and terminal window together. Choose local files to copy and commands to run at setup. |
-| <img src="assets/icons/worktrunk.svg" width="22" height="22" align="absmiddle" alt=""> [**Worktrunk**](https://worktrunk.dev/) | Switch, list, and merge worktrees from the command line. Hooks can install dependencies and start a development server. |
+## Workspace screenshots
+
+Select a preview to see the full screenshot. [Project images](assets/screenshots/README.md) may show earlier versions.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="assets/screenshots/dockazor.webp"><img src="assets/screenshots/dockazor-preview.webp" width="100%" alt="Dockazor · Task sidebar and terminal"></a><br>
+      <strong>Dockazor</strong> · Task sidebar and terminal
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="assets/screenshots/emdash.jpg"><img src="assets/screenshots/emdash-preview.webp" width="100%" alt="Emdash Classic · Workspace list and launcher"></a><br>
+      <strong>Emdash Classic</strong> · Workspace list and launcher
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="assets/screenshots/herdr.webp"><img src="assets/screenshots/herdr.webp" width="100%" alt="Herdr · Split terminal layout"></a><br>
+      <strong>Herdr</strong> · Split terminal layout
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="assets/screenshots/orca.jpg"><img src="assets/screenshots/orca.jpg" width="100%" alt="Orca · Chat and terminal views"></a><br>
+      <strong>Orca</strong> · Chat and terminal views
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="assets/screenshots/paradev.png"><img src="assets/screenshots/paradev.png" width="100%" alt="Paradev · Diff viewer"></a><br>
+      <strong>Paradev</strong> · Diff viewer
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="assets/screenshots/t3-code.webp"><img src="assets/screenshots/t3-code.webp" width="100%" alt="T3 Code · Conversation and code changes"></a><br>
+      <strong>T3 Code</strong> · Conversation and code changes
+    </td>
+  </tr>
+</table>
 
 ## Try it with Git alone
 
-To compare two approaches to the same bug, start both branches from the same commit. Run these commands from the root of your repository.
+A worktree gives each agent a separate checkout of the same repository. From the repository root, create two at the same commit.
 
 ```sh
 git worktree add -b fix/approach-a ../approach-a HEAD
 git worktree add -b fix/approach-b ../approach-b HEAD
 ```
 
-Open each directory in a separate terminal, give the agents the same failing test, and compare the patches. Did both pass the test? Which change would you be happier to maintain?
+Give both agents the same failing test. Ask one for the smallest fix and the other for a refactor. Run the tests in each checkout, then compare from the original directory.
 
-> [!TIP]
-> A [Git worktree](https://git-scm.com/docs/git-worktree) gives each agent a separate set of working files. When running both apps at once, use different ports and test databases. Worktrees still share your machine’s resources.
+```sh
+base=$(git merge-base fix/approach-a fix/approach-b)
+git -C ../approach-a status --short
+git -C ../approach-a diff --stat "$base"
+git -C ../approach-b status --short
+git -C ../approach-b diff --stat "$base"
+```
+
+Check the status output for untracked files. Omit `--stat` to read the patches. Which fix passes the tests with fewer unrelated changes?
+
+After committing any work you want to keep, remove the clean checkouts. The branches remain.
+
+```sh
+git worktree remove ../approach-a
+git worktree remove ../approach-b
+```
+
+## How tools are selected
+
+Each project must document how it helps run, separate, monitor or review concurrent coding sessions. Each tool appears once, under its main workflow. Entries can be removed if the project or workflow becomes unavailable.
 
 ## Suggest a tool
 
-I build [Dockazor](https://www.dockazor.com/). I list projects alphabetically in each section and welcome alternatives, corrections, and maintenance updates.
+Open an issue or pull request with the official link, your affiliation, and one example of a parallel workflow. Corrections are welcome.
 
-To suggest an addition, open an issue or pull request with the official link, your affiliation, and one concrete example of how the tool helps you run, separate, monitor, or review multiple coding sessions.
-
-[↑ Back to the guide](#where-to-start)
+[↑ Back to the guide](#run-coding-agents-in-parallel)

@@ -1,0 +1,11 @@
+# macOS Finder metadata
+.DS_Store
+
+# Local Dockazor workspace and generated container
+/.dockazor/
+/.devcontainer/
+
+# Local previews and review notes
+/README-preview.html
+/README-comparison.html
+/opus-review.txt
