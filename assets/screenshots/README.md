@@ -1,6 +1,6 @@
 # Workspace screenshots
 
-These screenshots come from the projects’ own sites and repositories. Each belongs to its respective owner.
+The screenshots in this folder come from each project's own site or repository, and each belongs to its project's owner. The links below point to the originals.
 
 - [Dockazor · Task sidebar and terminal](https://www.dockazor.com/demo-light.webp)
 - [Emdash Classic · Workspace list and launcher](https://emdash.com/media/blog/public-v1-beta/v1beta.jpg)

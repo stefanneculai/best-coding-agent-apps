@@ -6,7 +6,9 @@
 
 </div>
 
-| I want to… | Explore |
+A curated list of tools for running several coding agents, such as Claude Code and Codex, on the same repository at the same time. Start from what you want to do.
+
+| I want to… | Start here |
 | --- | --- |
 | Run Claude Code and Codex side by side | [Workspaces](#workspaces) · [Screenshots](#workspace-screenshots) |
 | See which terminal session needs an answer | [Terminals](#terminals) |
@@ -15,9 +17,11 @@
 | Automate setup for each branch | [Worktree tools](#worktree-tools) |
 | Try two approaches without installing another app | [Git walkthrough](#try-it-with-git-alone) |
 
-**I build Dockazor.** Each category lists tools alphabetically. [Selection criteria](#how-tools-are-selected)
+**Disclosure:** I build Dockazor, one of the tools listed here. Every category is in alphabetical order, and the [selection criteria](#how-tools-are-selected) are below.
 
 ## Workspaces
+
+Dedicated apps for running several agents side by side.
 
 <table>
   <tr><th align="left" width="24%">Project</th><th align="left" width="900">When to use it</th></tr>
@@ -31,6 +35,8 @@
 
 ## Terminals
 
+Terminal session managers that show which agent is waiting on you.
+
 <table>
   <tr><th align="left" width="24%">Project</th><th align="left" width="900">When to use it</th></tr>
   <tr><td><img src="assets/icons/agent-deck.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/asheshgoplani/agent-deck"><strong>Agent&nbsp;Deck</strong></a></td><td>Preview tmux sessions and fork a chat to try another approach.</td></tr>
@@ -43,6 +49,8 @@
 
 ## Task orchestration
 
+Boards and dashboards that take a task from assignment through review.
+
 <table>
   <tr><th align="left" width="24%">Project</th><th align="left" width="900">When to use it</th></tr>
   <tr><td><img src="assets/icons/conductor.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://www.conductor.build/"><strong>Conductor</strong></a></td><td>Give each task a cloud VM and share it with teammates.</td></tr>
@@ -51,6 +59,8 @@
 </table>
 
 ## Agent apps and editors
+
+Parallel sessions inside the agent app or editor you already use.
 
 <table>
   <tr><th align="left" width="24%">Project</th><th align="left" width="900">When to use it</th></tr>
@@ -63,6 +73,8 @@
 
 ## Worktree tools
 
+Command-line helpers that automate the setup of each branch's worktree.
+
 <table>
   <tr><th align="left" width="24%">Project</th><th align="left" width="900">When to use it</th></tr>
   <tr><td><img src="assets/icons/workmux.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/raine/workmux"><strong>workmux</strong></a></td><td>Open a terminal per worktree and copy in selected local files.</td></tr>
@@ -71,7 +83,7 @@
 
 ## Workspace screenshots
 
-Select a preview to see the full screenshot. [Project images](assets/screenshots/README.md) may show earlier versions.
+Click a preview to open the full screenshot. The images come from each project's own site or repository ([sources](assets/screenshots/README.md)) and may show earlier versions.
 
 <table>
   <tr>
@@ -108,14 +120,14 @@ Select a preview to see the full screenshot. [Project images](assets/screenshots
 
 ## Try it with Git alone
 
-A worktree gives each agent a separate checkout of the same repository. From the repository root, create two at the same commit.
+You don't need any of these tools to try the idea. A Git worktree is a second checkout of the same repository, so each agent can work in its own directory on its own branch. From the repository root, create two worktrees at the current commit.
 
 ```sh
 git worktree add -b fix/approach-a ../approach-a HEAD
 git worktree add -b fix/approach-b ../approach-b HEAD
 ```
 
-Give both agents the same failing test. Ask one for the smallest fix and the other for a refactor. Run the tests in each checkout, then compare from the original directory.
+Start one agent in each directory and give both the same failing test. Ask one for the smallest fix and the other for a refactor. Run the tests in each checkout, then compare the results from the original directory.
 
 ```sh
 base=$(git merge-base fix/approach-a fix/approach-b)
@@ -125,9 +137,9 @@ git -C ../approach-b status --short
 git -C ../approach-b diff --stat "$base"
 ```
 
-Check the status output for untracked files. Omit `--stat` to read the patches. Which fix passes the tests with fewer unrelated changes?
+The status output shows uncommitted and untracked files, which the diff leaves out. Drop `--stat` to read the full patches. Keep the fix that passes the tests with the fewest unrelated changes.
 
-After committing any work you want to keep, remove the clean checkouts. The branches remain.
+Commit anything you want to keep, then remove the checkouts. Git refuses to remove a worktree that still has uncommitted changes, and the branches stay after the worktrees are gone.
 
 ```sh
 git worktree remove ../approach-a
@@ -136,10 +148,10 @@ git worktree remove ../approach-b
 
 ## How tools are selected
 
-Each project must document how it helps run, separate, monitor or review concurrent coding sessions. Each tool appears once, under its main workflow. Entries can be removed if the project or workflow becomes unavailable.
+To be listed, a project must document how it helps you run, separate, monitor or review concurrent coding sessions. Each tool appears once, under its main workflow. An entry is removed if the project or the workflow is no longer available.
 
 ## Suggest a tool
 
-Open an issue or pull request with the official link, your affiliation, and one example of a parallel workflow. Corrections are welcome.
+Open an issue or pull request with the project's official link, your affiliation with it (if any), and one example of a parallel workflow it supports. Corrections to existing entries are welcome too.
 
-[↑ Back to the guide](#run-coding-agents-in-parallel)
+[↑ Back to top](#run-coding-agents-in-parallel)
