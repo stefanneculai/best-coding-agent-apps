@@ -10,6 +10,7 @@ The icons in this folder identify the projects listed in the [main README](../..
 | Orca | [PNG](https://orca.dev/icon.png) |
 | Paradev | [PNG](https://docs.paradev.com/favicon-192.png) |
 | T3 Code | [PNG](https://t3.codes/apple-touch-icon.png) |
+| Tesseract | [PNG](https://tesseract.dev/favicon.png) |
 | Agent Deck | [PNG](https://raw.githubusercontent.com/asheshgoplani/agent-deck/HEAD/site/apple-touch-icon.png) |
 | Agent of Empires | [PNG](https://raw.githubusercontent.com/agent-of-empires/agent-of-empires/HEAD/web/public/icon-192.png) |
 | Claude Squad | [ICO](https://raw.githubusercontent.com/smtg-ai/claude-squad/HEAD/web/src/app/favicon.ico) |

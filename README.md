@@ -31,6 +31,7 @@ Dedicated apps for running several agents side by side.
   <tr><td><img src="assets/icons/orca.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://orca.dev/"><strong>Orca</strong></a></td><td>Start jobs from Slack, Linear or GitHub and follow them in chat.</td></tr>
   <tr><td><img src="assets/icons/paradev.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://docs.paradev.com/workspaces"><strong>Paradev</strong></a></td><td>Compare solutions in local worktrees or separate cloud clones.</td></tr>
   <tr><td><img src="assets/icons/t3-code.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://t3.codes/"><strong>T3&nbsp;Code</strong></a></td><td>Use different agents for planning and coding in the same thread.</td></tr>
+  <tr><td><img src="assets/icons/tesseract.png" width="22" height="22" align="absmiddle" alt=""> <a href="https://tesseract.dev/agentic-ide/"><strong>Tesseract</strong></a></td><td>Run Claude Code, Codex and OpenCode side by side, one per conversation, on Windows, macOS or Linux.</td></tr>
 </table>
 
 ## Terminals
